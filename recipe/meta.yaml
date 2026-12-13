@@ -3,7 +3,7 @@
 
 package:
   name: r-fixest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 17372a789aaf9a3b04e8e0324feaf0f3c3c16f517baeb75e46289340332f0ee9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
